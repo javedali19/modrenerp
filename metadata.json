@@ -1,0 +1,6 @@
+{
+  "name": "MediClues+ AI Hospital ERP",
+  "description": "Enterprise AI-native Hospital ERP & Operating System featuring Command Center, Patient 360, Clinical Workflows, Revenue Cycle, and Intelligent Automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
